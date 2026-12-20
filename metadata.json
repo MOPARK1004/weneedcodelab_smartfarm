@@ -1,0 +1,6 @@
+{
+  "name": "스마트팜 3D 아두이노 시뮬레이터",
+  "description": "아두이노 우노, FC-28 토양수분센서, L9110S 모터드라이버, 신호등 LED 모듈, 수중 워터펌프로 구성된 인터랙티브 스마트팜 3D 시뮬레이터",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
